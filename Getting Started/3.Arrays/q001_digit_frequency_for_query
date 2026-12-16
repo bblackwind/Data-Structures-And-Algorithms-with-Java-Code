@@ -1,0 +1,16 @@
+public class q001_digit_frequency_for_query{
+
+    public static Scanner sc = new Scanner(System.in);
+
+    public static void digitFreq(int n, int[] query){
+        int[] arr = new arr[10];
+        for(int q : query){
+            arr[q-1] = arr[q-1]+1;
+
+        }
+    }
+
+    public static void main(String[] args){
+
+    }
+}

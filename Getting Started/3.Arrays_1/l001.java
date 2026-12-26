@@ -60,6 +60,28 @@ public class l001{
         return -1;
     }
 
+    public static int spanOfArray(int[] arr){
+        int max = maximum(arr);
+        int min = minimum(arr);
+        return (max-min);
+    }
+
+    public static void swap(int[] arr, int i, int j){  
+            int temp = arr[i];
+            arr[i] = arr[j];
+            arr[j] = temp;  
+    }
+
+    public static void reverseOfArray(int[] arr){
+        int i=0;
+        int j = arr.length - 1;
+        while(i<j){
+            swap(arr,i,j);
+            i++;
+            j--;
+        }
+    }
+
 
     public static void main(String[] args){
 
@@ -72,7 +94,10 @@ public class l001{
         // display2(arr);
         // System.out.println(maximum(arr));
         // System.out.println(minimum(arr));
-        System.out.println(find(arr,-3));
+        // System.out.println(find(arr,-3));
+        // System.out.println(spanOfArray(arr));
+       reverseOfArray(arr);
+       display1(arr);
 
     }
 
